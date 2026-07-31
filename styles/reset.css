@@ -9,8 +9,7 @@
     box-sizing: border-box;
 }
 
-html,
-body {
+html {
     max-width: 100%;
     overflow-x: hidden;
 }
