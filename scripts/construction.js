@@ -1,7 +1,7 @@
 const construcciones = [
     {
         icon: "fa-solid fa-hammer",
-        image: "/assets/images/baseAndResources/carpentry.jpg",
+        image: "assets/images/baseAndResources/carpentry.jpg",
         title: "Carpintería",
         category: "Artesanía",
         description: "La base de cualquier refugio. Permite construir paredes, puertas, ventanas, escaleras y vallas de madera. Es la habilidad más accesible para empezar a fortificar tu base.",
@@ -9,7 +9,7 @@ const construcciones = [
     },
     {
         icon: "fa-solid fa-cubes",
-        image: "/assets/images/baseAndResources/masonry.jpg",
+        image: "assets/images/baseAndResources/masonry.jpg",
         title: "Mampostería",
         category: "Artesanía",
         description: "Estructuras de piedra y ladrillo. Ofrece paredes y marcos mucho más resistentes que la madera, ideales para bases permanentes a largo plazo.",
@@ -17,7 +17,7 @@ const construcciones = [
     },
     {
         icon: "fa-solid fa-fire",
-        image: "/assets/images/baseAndResources/blacksmithing.PNG",
+        image: "assets/images/baseAndResources/blacksmithing.PNG",
         title: "Herrería",
         category: "Artesanía",
         description: "Forja tus propios materiales y estructuras metálicas desde cero: hornos, yunques y hojas de metal que luego se usan en otras construcciones.",
@@ -25,7 +25,7 @@ const construcciones = [
     },
     {
         icon: "fa-solid fa-bolt",
-        image: "/assets/images/baseAndResources/welding.jpg",
+        image: "assets/images/baseAndResources/welding.jpg",
         title: "Soldadura",
         category: "Artesanía",
         description: "El nivel más alto de defensa estructural. Paredes y puertas de metal soldado, las más resistentes de todo el juego frente a ataques prolongados.",
@@ -33,7 +33,7 @@ const construcciones = [
     },
     {
         icon: "fa-solid fa-mug-hot",
-        image: "/assets/images/baseAndResources/pottery.PNG",
+        image: "assets/images/baseAndResources/pottery.PNG",
         title: "Alfarería",
         category: "Artesanía",
         description: "Cerámica funcional hecha a mano: ánforas, ollas y recipientes de barro, útiles para almacenar agua y alimentos de forma duradera.",
@@ -41,7 +41,7 @@ const construcciones = [
     },
     {
         icon: "fa-solid fa-seedling",
-        image: "/assets/images/baseAndResources/agriculture.png",
+        image: "assets/images/baseAndResources/agriculture.png",
         title: "Agricultura",
         category: "Granja",
         description: "Asegura tu supervivencia a largo plazo. Parcelas de cultivo, composteros y gallineros para dejar de depender del saqueo.",
@@ -49,7 +49,7 @@ const construcciones = [
     },
     {
         icon: "fa-solid fa-cow",
-        image: "/assets/images/baseAndResources/cattle.png",
+        image: "assets/images/baseAndResources/cattle.png",
         title: "Ganadería",
         category: "Granja",
         description: "Cría vacas, ovejas, cerdos y gallinas como fuente renovable de carne, leche, lana y huevos. Requiere cuidado constante, pero reduce tu dependencia del saqueo.",

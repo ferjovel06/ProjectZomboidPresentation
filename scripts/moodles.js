@@ -1,6 +1,6 @@
 const moodles = [
     {
-        image: "/assets/images/moodles/Mood_Exhausted.webp",
+        image: "assets/images/moodles/Mood_Exhausted.webp",
         title: "Agotamiento",
         category: "Necesidades",
         severity: "media",
@@ -12,7 +12,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Mood_Hungover.webp",
+        image: "assets/images/moodles/Mood_Hungover.webp",
         title: "Resaca",
         category: "Ánimo",
         severity: "baja",
@@ -24,7 +24,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Mood_Ill.webp",
+        image: "assets/images/moodles/Mood_Ill.webp",
         title: "Enfermedad",
         category: "Salud",
         severity: "alta",
@@ -36,7 +36,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Mood_Nauseous.webp",
+        image: "assets/images/moodles/Mood_Nauseous.webp",
         title: "Náuseas",
         category: "Salud",
         severity: "media",
@@ -48,7 +48,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Mood_Panicked.webp",
+        image: "assets/images/moodles/Mood_Panicked.webp",
         title: "Pánico",
         category: "Ánimo",
         severity: "media",
@@ -60,7 +60,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Mood_Sleepy.webp",
+        image: "assets/images/moodles/Mood_Sleepy.webp",
         title: "Somnolencia",
         category: "Necesidades",
         severity: "media",
@@ -72,7 +72,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Mood_Stressed.webp",
+        image: "assets/images/moodles/Mood_Stressed.webp",
         title: "Estrés",
         category: "Ánimo",
         severity: "baja",
@@ -84,7 +84,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Mood_Zombified.webp",
+        image: "assets/images/moodles/Mood_Zombified.webp",
         title: "Infectado por el virus",
         category: "Salud",
         severity: "alta",
@@ -96,7 +96,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Status_Bleeding.webp",
+        image: "assets/images/moodles/Status_Bleeding.webp",
         title: "Sangrado",
         category: "Salud",
         severity: "alta",
@@ -108,7 +108,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Status_DifficultyBreathing.webp",
+        image: "assets/images/moodles/Status_DifficultyBreathing.webp",
         title: "Dificultad para respirar",
         category: "Salud",
         severity: "alta",
@@ -120,7 +120,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Status_Hunger.webp",
+        image: "assets/images/moodles/Status_Hunger.webp",
         title: "Hambre",
         category: "Necesidades",
         severity: "media",
@@ -132,7 +132,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Status_InjuredMajor.webp",
+        image: "assets/images/moodles/Status_InjuredMajor.webp",
         title: "Heridas graves",
         category: "Salud",
         severity: "alta",
@@ -144,7 +144,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Status_TemperatureHot.webp",
+        image: "assets/images/moodles/Status_TemperatureHot.webp",
         title: "Calor",
         category: "Clima",
         severity: "media",
@@ -156,7 +156,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Status_TemperatureLow.webp",
+        image: "assets/images/moodles/Status_TemperatureLow.webp",
         title: "Frío",
         category: "Clima",
         severity: "media",
@@ -168,7 +168,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Status_Thirst.webp",
+        image: "assets/images/moodles/Status_Thirst.webp",
         title: "Sed",
         category: "Necesidades",
         severity: "alta",
@@ -180,7 +180,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Status_Wet.webp",
+        image: "assets/images/moodles/Status_Wet.webp",
         title: "Mojado",
         category: "Clima",
         severity: "baja",
@@ -192,7 +192,7 @@ const moodles = [
         ]
     },
     {
-        image: "/assets/images/moodles/Status_Wired.webp",
+        image: "assets/images/moodles/Status_Wired.webp",
         title: "Estimulado",
         category: "Ánimo",
         severity: "baja",
