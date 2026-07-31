@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Project Zomboid</title>
+    <meta name="description" content="A survival game set in a post-apocalyptic world.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <div class="fade-wrapper">
+        <div class="hero fade-out-section">
+            <header class="navbar">
+                <img src="/assets/images/logo.png" alt="Project Zomboid Logo" class="logo">
+            </header>
+            <div class="content">
+                <h1>This is how you died.</h1>
+            </div>
+            <div class="footer">
+                <p class="scroll-down"><i class="fa-solid fa-angles-down"></i> Scroll to survive <i
+                        class="fa-solid fa-angles-down"></i></p>
+            </div>
+            <canvas class="rain"></canvas>
+        </div>
+    </div>
+
+    <section class="about reveal">
+        <div class="about-card">
+            <h2>¿Qué es Project Zomboid?</h2>
+            <p>
+                Project Zomboid es un juego en el que intentas sobrevivir al apocalipsis zombi en un mundo realista y
+                abierto. Puedes
+                saquear, construir, fabricar, cultivar y explorar mientras gestionas tu salud, tus recursos y cada
+                decisión que tomes.
+                No hay victorias predefinidas ni escapadas garantizadas. Cada historia es única, y cada superviviente
+                tiene que
+                enfrentarse a la misma pregunta: ¿cuánto tiempo puedes sobrevivir?
+            </p>
+        </div>
+
+        <div class="about-image">
+            <img src="/assets/images/survivor.jpg" alt="Superviviente de Project Zomboid">
+        </div>
+    </section>
+
+    <section class="survival reveal">
+        <div class="survival-card">
+
+            <h2>Supervivencia</h2>
+            <p class="section-description">
+                En Project Zomboid, los <strong>Moodles</strong> representan el estado físico y mental de tu personaje.
+                Aprender a interpretarlos es una de las habilidades más importantes para sobrevivir. Pasa el cursor
+                sobre cada icono para descubrir qué significa y cómo solucionarlo.
+            </p>
+            <div class="moodles-grid">
+            </div>
+        </div>
+    </section>
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+
+    <script src="scripts/moodles.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

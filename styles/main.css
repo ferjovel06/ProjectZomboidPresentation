@@ -1,0 +1,380 @@
+@font-face {
+    font-family: "Special Elite";
+    src: url('/assets/fonts/SpecialElite-Regular.ttf');
+}
+
+/* @font-face {
+    font-family: "Inter";
+    src: url('/assets/fonts/Inter_18pt-Regular.ttf');
+} */
+body {
+    font-family: "Special Elite", system-ui;
+    background-color: #0a0a0a;
+}
+
+/* Landing Page */
+.hero-wrapper {
+    height: 100dvh;
+}
+
+.hero {
+    position: sticky;
+    top: 0;
+
+    background-image: url('/assets/images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+
+    min-height: 100dvh;
+    height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 0;
+}
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    padding: 1.5rem 2rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 2;
+}
+
+.logo {
+    width: clamp(120px, 18vw, 200px);
+    height: auto;
+}
+
+.content,
+.footer {
+    position: relative;
+    z-index: 2;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.rain {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hero h1 {
+    color: white;
+    text-align: center;
+    font-size: clamp(2rem, 6vw, 3rem);
+    padding-inline: 1rem;
+}
+
+.footer {
+    position: absolute;
+    bottom: clamp(20px, 5vh, 40px);
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: white;
+    white-space: nowrap;
+}
+
+/* About */
+.about {
+    min-height: 100vh;
+    padding: 2rem 8%;
+    display: grid;
+    grid-template-columns: 0.9fr 1.3fr;
+    align-items: center;
+    gap: 1rem;   
+    background-image: url('/assets/images/about.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.about-card {
+    position: relative;
+    background: rgba(255, 255, 255, .06);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 16px;
+    border: 1px solid rgba(135, 206, 250, .25);
+    color: white;
+    overflow: hidden;
+    isolation: isolate;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+/* Glow pulsante detrás de la card */
+.about-card::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 16px;
+    padding: 2px;
+    background: linear-gradient(120deg, transparent, #abaeaf, transparent);
+    background-size: 200% 200%;
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    z-index: -1;
+    animation: borderGlow 4s linear infinite;
+}
+
+/* Resplandor suave difuso alrededor */
+.about-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    box-shadow: 0 0 0 rgba(135, 206, 250, 0);
+    animation: pulseGlow 3s ease-in-out infinite;
+    pointer-events: none;
+    z-index: -2;
+}
+
+@keyframes borderGlow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 200% 50%;
+    }
+}
+
+@keyframes pulseGlow {
+
+    0%,
+    100% {
+        box-shadow: 0 0 15px rgba(135, 206, 250, .15);
+    }
+
+    50% {
+        box-shadow: 0 0 30px rgba(135, 206, 250, .35);
+    }
+}
+
+/* Hover: la card "respira" un poco al acercar el cursor */
+.about-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgba(135, 206, 250, .15);
+}
+
+.about-card h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 1.5rem;
+}
+
+.about-card p {
+    line-height: 1.8;
+    font-size: 1.05rem;
+    color: #d6d6d6;
+}
+
+.about-card h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 1.5rem;
+}
+
+.about-card p {
+    line-height: 1.8;
+    font-size: 1.05rem;
+    color: #d6d6d6;
+}
+
+.about-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+
+    border-radius: 12px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .45);
+}
+
+@media (max-width: 900px) {
+    .about {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .about-card {
+        order: 2;
+    }
+
+    .about-image {
+        order: 1;
+    }
+
+    .about-image img {
+        width: 100%;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+}
+
+/* Survival Guide */
+.survival {
+    min-height: 100vh;
+    padding: 6rem 12%;
+    background-image: url('/assets/images/survival.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.survival-card {
+    width: min(1200px, 100%);
+    margin-inline: auto;
+    padding: 3rem;
+    border-radius: 20px;
+    background: rgba(10, 10, 10, .82);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, .08);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .5);
+}
+
+.survival h2 {
+    text-align: center;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 1rem;
+}
+
+.section-description {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 4rem;
+    color: #bdbdbd;
+    line-height: 1.7;
+}
+
+.moodles-grid {
+
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fill, 80px);
+    justify-content: center;
+    gap: 1.8rem;
+}
+
+.moodle {
+    position: relative;
+    cursor: pointer;
+    min-width: 0;
+}
+
+.moodle img {
+    object-fit: contain;
+    transition: transform .25s ease,
+        filter .25s ease;
+}
+
+.moodle:hover img {
+    transform: scale(1.2);
+    filter:
+        drop-shadow(0 0 8px rgba(255, 190, 0, .8)) drop-shadow(0 0 18px rgba(255, 190, 0, .3));
+}
+
+.tooltip {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 15px);
+    transform: translateX(-50%) translateY(10px);
+    width: min(280px, calc(100vw - 2rem));
+    padding: 1rem;
+    border-radius: 12px;
+    background: rgba(18, 18, 18, .97);
+    border: 1px solid #4c4c4c;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .5);
+    opacity: 0;
+    visibility: hidden;
+    transition: .25s;
+    z-index: 100;
+}
+
+.tooltip::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    transform: translateX(-50%);
+    border-width: 8px;
+    border-style: solid;
+    border-color: #171717 transparent transparent transparent;
+}
+
+.moodle:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+.tooltip h3 {
+    font-size: 1.1rem;
+    color: #ffc84a;
+    margin-bottom: .75rem;
+}
+
+.tooltip p {
+    font-family: system-ui;
+    font-size: .9rem;
+    color: #d9d9d9;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .survival {
+        padding: 3rem 1rem;
+    }
+
+    .survival-card {
+        padding: 1.5rem;
+    }
+
+    .moodles-grid {
+        grid-template-columns:
+            repeat(auto-fill, minmax(80px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .moodle img {
+        width: 56px;
+        height: 56px;
+    }
+
+    .tooltip {
+        width: min(220px, 90vw);
+    }
+}
