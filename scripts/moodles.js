@@ -120,6 +120,18 @@ const moodles = [
         ]
     },
     {
+        image: "assets/images/moodles/Status_HeavyLoad.webp",
+        title: "Carga pesada",
+        category: "Salud",
+        severity: "alta",
+        description: "Tu personaje lleva demasiado peso, lo que reduce su movilidad y aumenta el riesgo de lesiones.",
+        solution: [
+            "Deja caer algunos objetos.",
+            "Usa un vehículo para transportar la carga.",
+            "Distribuye el peso de manera más equilibrada."
+        ]
+    },
+    {
         image: "assets/images/moodles/Status_Hunger.webp",
         title: "Hambre",
         category: "Necesidades",
@@ -192,14 +204,15 @@ const moodles = [
         ]
     },
     {
-        image: "assets/images/moodles/Status_Wired.webp",
-        title: "Estimulado",
-        category: "Ánimo",
+        image: "assets/images/moodles/Status_Windchill.webp",
+        title: "Baja temperatura",
+        category: "Clima",
         severity: "baja",
-        description: "Has consumido estimulantes como café o vitaminas. Permanecerás despierto durante más tiempo.",
+        description: "La temperatura ambiente es muy baja, lo que puede afectar tu salud y capacidad de supervivencia.",
         solution: [
-            "Espera a que desaparezca el efecto.",
-            "Evita tomar más estimulantes si necesitas dormir."
+            "Busca un lugar caliente.",
+            "Usa ropa térmica.",
+            "Evita exponerte al frío por mucho tiempo."
         ]
     }
 ];
